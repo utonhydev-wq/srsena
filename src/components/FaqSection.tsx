@@ -5,7 +5,7 @@ import { PlusIcon } from './Icons';
 
 export function FaqSection() {
   const { ref, visible } = useReveal<HTMLElement>();
-  const [openId, setOpenId] = useState<string | null>(FAQ_ITEMS[0].id);
+  const [openId, setOpenId] = useState<string | null>(null);
 
   const handleToggle = (id: string) => {
     setOpenId((prev) => (prev === id ? null : id));
