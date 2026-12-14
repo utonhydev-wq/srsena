@@ -20,54 +20,10 @@ export function Hero({ status }: HeroProps) {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden pt-[calc(5.25rem+env(safe-area-inset-top))] pb-16 sm:pt-[calc(6.5rem+env(safe-area-inset-top))] sm:pb-24"
+      className="bg-[#FAF8F4] dark:bg-[#111510] pt-[calc(5.25rem+env(safe-area-inset-top))] pb-16 sm:pt-[calc(6.5rem+env(safe-area-inset-top))] sm:pb-24"
     >
-      {/* Architectural SVG backdrop inspired by Sr. Sena geometric monogram */}
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 1440 720"
-        fill="none"
-        preserveAspectRatio="xMidYMin slice"
-        className="pointer-events-none absolute inset-0 h-full w-full overflow-hidden text-[#3F4D30]/[0.07] dark:text-[#C6A76F]/[0.08]"
-      >
-        <path
-          d="M120 0V720M1320 0V720M0 160H1440M0 560H1440"
-          stroke="currentColor"
-          strokeWidth="1"
-        />
-        <path
-          d="M920 80H1240V220H1040V360H1240V520H920"
-          stroke="currentColor"
-          strokeWidth="1.25"
-        />
-        <rect
-          x="1032"
-          y="212"
-          width="16"
-          height="16"
-          fill="#B0925D"
-          fillOpacity="0.22"
-        />
-        <rect
-          x="1032"
-          y="352"
-          width="16"
-          height="16"
-          fill="#B0925D"
-          fillOpacity="0.22"
-        />
-        <rect
-          x="912"
-          y="512"
-          width="16"
-          height="16"
-          fill="#B0925D"
-          fillOpacity="0.22"
-        />
-      </svg>
-
-      <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Primary conversion column */}
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-4 mb-7">
