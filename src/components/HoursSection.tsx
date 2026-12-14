@@ -1,4 +1,4 @@
-import { BUSINESS, buildWhatsAppUrl } from '../data/business';
+import { buildWhatsAppUrl } from '../data/business';
 import { useReveal } from '../hooks/useReveal';
 import { SCHEDULE_ROWS, type BusinessStatus } from '../utils/hours';
 import { ClockIcon, WhatsAppIcon } from './Icons';
@@ -77,7 +77,7 @@ export function HoursSection({ status }: HoursSectionProps) {
                   className="flex items-center justify-center gap-2.5 w-full px-5 py-3.5 rounded-xl bg-[#3F4D30] text-sm font-semibold text-white text-center leading-snug box-border overflow-hidden hover:bg-[#313D25] dark:bg-[#5B6E46] dark:text-[#F4F2EC] dark:hover:bg-[#4D5E3B] transition-colors duration-200"
                 >
                   <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                  <span>Agendar pelo WhatsApp ({BUSINESS.whatsappDisplay})</span>
+                  <span>Agendar pelo WhatsApp</span>
                 </a>
               </div>
             </div>
