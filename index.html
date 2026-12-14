@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#111510" />
+    <title>Barbearia Sr. Sena — Corte & Barba em Jardim Jordão, Jaboatão</title>
+    <meta
+      name="description"
+      content="Barbearia Sr. Sena por Miqueas Sena em Jardim Jordão, Jaboatão dos Guararapes – PE. Corte masculino, barba, degradê e corte kids. Agende pelo WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Barbearia Sr. Sena" />
+    <meta property="og:title" content="Barbearia Sr. Sena — Corte & Barba em Jardim Jordão, Jaboatão" />
+    <meta
+      property="og:description"
+      content="Corte masculino de precisão, barba alinhada e atendimento infantil na Rua São Bento, 106 — Jardim Jordão, Jaboatão dos Guararapes – PE."
+    />
+    <meta property="og:image" content="/assets/aistudio/logo_miqueias_5344afb6.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Barbearia Sr. Sena — Miqueas Sena" />
+    <meta
+      name="twitter:description"
+      content="Corte masculino, barba & acabamento e corte kids em Jardim Jordão, Jaboatão dos Guararapes – PE."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/logo_miqueias_5344afb6.jpg" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/logo_miqueias_5344afb6.jpg" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/logo_miqueias_5344afb6.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sr-sena-theme');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            if (meta) meta.setAttribute('content', '#FAF8F4');
+          } else {
+            document.documentElement.classList.add('dark');
+            if (meta) meta.setAttribute('content', '#111510');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BarberShop",
+        "name": "Barbearia Sr. Sena",
+        "description": "Barbearia comandada por Miqueas Sena em Jardim Jordão, Jaboatão dos Guararapes – PE. Corte masculino, barba e acabamento, corte kids e combo corte + barba.",
+        "image": "/assets/aistudio/logo_miqueias_5344afb6.jpg",
+        "telephone": "+55-81-98593-9566",
+        "sameAs": ["https://www.instagram.com/sr._sena_/"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua São Bento, 106 — Jardim Jordão",
+          "addressLocality": "Jaboatão dos Guararapes",
+          "addressRegion": "PE",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -8.1519897,
+          "longitude": -34.935548
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "09:00",
+            "closes": "12:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF8F4] text-[#1C2018] dark:bg-[#111510] dark:text-[#F4F2EC] antialiased selection:bg-[#3F4D30]/15 selection:text-[#1C2018] dark:selection:bg-[#C6A76F]/25 dark:selection:text-[#F4F2EC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
