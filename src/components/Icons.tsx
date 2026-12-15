@@ -196,21 +196,27 @@ export function PlayIcon({ className = 'w-6 h-6', ...props }: IconProps) {
   );
 }
 
-export function ChatSupportIcon({ className = 'w-5 h-5', ...props }: IconProps) {
+export function ChatSupportIcon({
+  className = 'w-7 h-7 text-[#C9AE74] transition-colors duration-200',
+  ...props
+}: IconProps) {
   return (
     <svg
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.8"
+      strokeWidth="1.65"
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
       className={className}
       {...props}
     >
-      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
-      <path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" strokeWidth="2.4" />
+      <path d="M12 2.75C6.89 2.75 2.75 6.66 2.75 11.48c0 1.82.6 3.51 1.62 4.91l-.96 3.86 4.02-.95c1.38.67 2.94 1.05 4.57 1.05 5.11 0 9.25-3.91 9.25-8.87S17.11 2.75 12 2.75Z" />
+      <circle cx="9.2" cy="13.8" r="1.45" />
+      <circle cx="14.8" cy="13.8" r="1.45" />
+      <path d="M10.2 12.7L14.8 7.8" />
+      <path d="M13.8 12.7L9.2 7.8" />
     </svg>
   );
 }

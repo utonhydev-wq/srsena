@@ -98,15 +98,8 @@ export function FloatingAssistant({ status }: FloatingAssistantProps) {
           {/* Compact high-contrast header */}
           <div className="shrink-0 flex items-center justify-between gap-2 bg-[#3F4D30] px-3.5 py-2.5 text-white dark:bg-[#232D1D] dark:text-[#F4F2EC]">
             <div className="flex items-center gap-2.5 min-w-0">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white p-1">
-                <img
-                  src={BUSINESS.logoSrc}
-                  alt=""
-                  aria-hidden="true"
-                  className="h-full w-full rounded-full object-contain"
-                  width={24}
-                  height={24}
-                />
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#B0925D]/80 bg-[#181E16]">
+                <ChatSupportIcon className="w-5 h-5 text-[#C9AE74]" />
               </span>
               <div className="min-w-0">
                 <p className="font-display text-sm font-bold leading-tight text-white">
@@ -226,9 +219,9 @@ export function FloatingAssistant({ status }: FloatingAssistantProps) {
             onClick={() => setIsOpen(true)}
             aria-label="Abrir assistente virtual da Barbearia Sr. Sena"
             title="Tirar dúvidas"
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-[#B0925D]/45 bg-white text-[#3F4D30] shadow-lg hover:scale-105 hover:border-[#B0925D] dark:border-[#C6A76F]/45 dark:bg-[#181E16] dark:text-[#C6A76F] transition-transform duration-200 cursor-pointer"
+            className="group flex w-14 h-14 items-center justify-center rounded-full bg-[#181E16] border-[1.5px] border-[rgba(176,146,93,0.8)] shadow-[0_8px_24px_rgba(0,0,0,0.42)] hover:border-[#D4B882] hover:-translate-y-0.5 transition-[transform,border-color,box-shadow] duration-200 cursor-pointer"
           >
-            <ChatSupportIcon className="w-5 h-5" />
+            <ChatSupportIcon className="w-7 h-7 text-[#C9AE74] group-hover:text-[#E2CA96] transition-colors duration-200" />
           </button>
         )}
 
